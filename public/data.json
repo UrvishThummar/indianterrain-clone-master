@@ -1,0 +1,720 @@
+{
+  "hero": {
+    "title": "Indian Terrain",
+    "subtitle": "Discover Premium Men's Fashion",
+    "description": "Shop the latest collection of shirts, trousers, t-shirts, and more",
+    "ctaText": "Shop Now",
+    "ctaLink": "/collections/all",
+    "backgroundImage": "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=1920&h=800&fit=crop"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Shirts",
+      "productCount": 948,
+      "link": "/collections/mens-shirts",
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "T-shirts",
+      "productCount": 187,
+      "link": "/collections/mens-t-shirts",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Trousers",
+      "productCount": 220,
+      "link": "/collections/mens-trousers",
+      "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Denims",
+      "productCount": 117,
+      "link": "/collections/mens-jeans",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Men Brooklyn Fit Cotton Stretch Trouser",
+      "price": 2499,
+      "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 2,
+      "name": "Men Solid Full Sleeve Cotton Stretch Shirt",
+      "price": 1999,
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop",
+      "category": "Shirts"
+    },
+    {
+      "id": 3,
+      "name": "Slim Fit Stretchable Denim Jeans",
+      "price": 2799,
+      "salePrice": 2239,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop",
+      "category": "Denims"
+    },
+    {
+      "id": 4,
+      "name": "Classic Fit Linen Shirt",
+      "price": 1899,
+      "salePrice": 1709,
+      "discount": 10,
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop",
+      "category": "Shirts"
+    },
+    {
+      "id": 5,
+      "name": "Slim Fit Chino Pants",
+      "price": 2299,
+      "salePrice": 1954,
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 6,
+      "name": "Regular Fit Polo T-Shirt",
+      "price": 1299,
+      "salePrice": 974,
+      "discount": 25,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "category": "T-shirts"
+    },
+    {
+      "id": 7,
+      "name": "Slim Fit Cotton Casual Shirt",
+      "price": 1799,
+      "salePrice": 1619,
+      "discount": 10,
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&h=500&fit=crop",
+      "category": "Shirts"
+    },
+    {
+      "id": 8,
+      "name": "Slim Fit Stretchable Jeans",
+      "price": 2599,
+      "salePrice": 2079,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&h=500&fit=crop",
+      "category": "Denims"
+    },
+    {
+      "id": 9,
+      "name": "Regular Fit Cotton Trousers",
+      "price": 1999,
+      "salePrice": 1699,
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 10,
+      "name": "Oversized Graphic T-Shirt",
+      "price": 999,
+      "salePrice": 799,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "category": "T-shirts"
+    },
+    {
+      "id": 11,
+      "name": "Slim Fit Denim Jacket",
+      "price": 3499,
+      "salePrice": 2799,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop",
+      "category": "Denims"
+    },
+    {
+      "id": 12,
+      "name": "Classic Fit Linen Shirt - Blue",
+      "price": 1899,
+      "salePrice": 1709,
+      "discount": 10,
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&h=500&fit=crop",
+      "category": "Shirts"
+    },
+    {
+      "id": 13,
+      "name": "Men Urban Fit Cotton Stretch Trouser",
+      "price": 2299,
+      "salePrice": 1954,
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 14,
+      "name": "Men Solid Cotton Shorts",
+      "price": 1499,
+      "salePrice": 1124,
+      "discount": 25,
+      "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=500&fit=crop",
+      "category": "Shorts"
+    },
+    {
+      "id": 15,
+      "name": "Men Brooklyn Fit Linen Blend Trouser",
+      "price": 2799,
+      "salePrice": 2239,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 16,
+      "name": "Men Solid Polo T-Shirt",
+      "price": 1299,
+      "salePrice": 974,
+      "discount": 25,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "category": "T-shirts"
+    },
+    {
+      "id": 17,
+      "name": "Men Solid Full Sleeve Linen Shirt",
+      "price": 2199,
+      "salePrice": 1979,
+      "discount": 10,
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop",
+      "category": "Shirts"
+    },
+    {
+      "id": 18,
+      "name": "Men Slim Fit Denim Jeans",
+      "price": 2999,
+      "salePrice": 2399,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop",
+      "category": "Denims"
+    },
+    {
+      "id": 19,
+      "name": "Men Regular Fit Cargo Pants",
+      "price": 2399,
+      "salePrice": 2039,
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 20,
+      "name": "Men Striped Cotton T-Shirt",
+      "price": 1099,
+      "salePrice": 879,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "category": "T-shirts"
+    },
+    {
+      "id": 21,
+      "name": "Men Checkered Casual Shirt",
+      "price": 1899,
+      "salePrice": 1709,
+      "discount": 10,
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&h=500&fit=crop",
+      "category": "Shirts"
+    },
+    {
+      "id": 22,
+      "name": "Men Skinny Fit Stretch Jeans",
+      "price": 2699,
+      "salePrice": 2159,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&h=500&fit=crop",
+      "category": "Denims"
+    },
+    {
+      "id": 23,
+      "name": "Men Formal Dress Pants",
+      "price": 2599,
+      "salePrice": 2209,
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=500&fit=crop",
+      "category": "Trousers"
+    },
+    {
+      "id": 24,
+      "name": "Men V-Neck Cotton T-Shirt",
+      "price": 899,
+      "salePrice": 719,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "category": "T-shirts"
+    }
+  ],
+  "flyingOffShelf": [
+    {
+      "id": 1,
+      "name": "MEN SOLID FULL SLEEVE COTTON STRETCH S...",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05399LS-Aqua_02.jpg?v=1707619240&width=600",
+      "originalPrice": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "gstSavings": "Save additional 6.25% GST on MRP"
+    },
+    {
+      "id": 2,
+      "name": "MEN SOLID COTTON SHORTS",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSO00249_Darkgrey_02.jpg?v=1707624263&width=1000",
+      "originalPrice": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "gstSavings": "Save additional 6.25% GST on MRP"
+    },
+    {
+      "id": 3,
+      "name": "MEN URBAN FIT COTTON STRETCH TROUSER",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01170-Black_02.jpg?v=1707629829&width=600",
+      "originalPrice": 2599,
+      "salePrice": 2437,
+      "discount": 6,
+      "gstSavings": "Save additional 6.25% GST on MRP"
+    },
+    {
+      "id": 4,
+      "name": "MEN BROOKLYN FIT COTTON STRETCH TROU...",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01138-Black_02.jpg?v=1718950562&width=600",
+      "originalPrice": 2099,
+      "salePrice": 1349,
+      "discount": 50,
+      "gstSavings": "Save additional 6.25% GST on MRP"
+    },
+    {
+      "id": 5,
+      "name": "MEN SOLID FULL SLEEVE COTTON STRETCH S...",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR00715_BROWN_02.jpg?v=1707627534&width=1000",
+      "originalPrice": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "gstSavings": "Save additional 6.25% GST on MRP"
+    },
+    {
+      "id": 6,
+      "name": "MEN SOLID COTTON SHORTS",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05398LS-Burgundy_01.jpg?v=1741240019&width=600",
+      "originalPrice": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "gstSavings": "Save additional 6.25% GST on MRP"
+    }
+  ],
+  "newArrivals": [
+    {
+      "id": 1,
+      "name": "Men Solid Full Sleeve Cotton Stretch Shirt",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05399LS-Aqua_02.jpg?v=1707619240&width=600",
+      "price": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "category": "Shirts"
+    },
+    {
+      "id": 2,
+      "name": "Men Urban Fit Cotton Stretch Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01170-Black_02.jpg?v=1707629829&width=600",
+      "price": 2599,
+      "salePrice": 2437,
+      "discount": 6,
+      "category": "Trousers"
+    },
+    {
+      "id": 3,
+      "name": "Men Brooklyn Fit Cotton Stretch Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01138-Black_02.jpg?v=1718950562&width=600",
+      "price": 2099,
+      "salePrice": 1349,
+      "discount": 50,
+      "category": "Trousers"
+    },
+    {
+      "id": 4,
+      "name": "Men Solid Cotton Shorts",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSO00249_Darkgrey_02.jpg?v=1707624263&width=1000",
+      "price": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "category": "Shorts"
+    },
+    {
+      "id": 5,
+      "name": "Men Casual Cotton Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR00715_BROWN_02.jpg?v=1707627534&width=1000",
+      "price": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "category": "Trousers"
+    },
+    {
+      "id": 6,
+      "name": "Men Solid Full Sleeve Shirt",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05398LS-Burgundy_01.jpg?v=1741240019&width=600",
+      "price": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "category": "Shirts"
+    }
+  ],
+  "shirts": [
+    {
+      "id": 1,
+      "name": "Men Solid Full Sleeve Cotton Shirt - Aqua",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05399LS-Aqua_02.jpg?v=1707619240&width=600",
+      "price": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "category": "Shirts"
+    },
+    {
+      "id": 2,
+      "name": "Men Solid Full Sleeve Shirt - Burgundy",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05398LS-Burgundy_01.jpg?v=1741240019&width=600",
+      "price": 1999,
+      "salePrice": 1799,
+      "discount": 10,
+      "category": "Shirts"
+    },
+    {
+      "id": 3,
+      "name": "Men Checked Casual Shirt",
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&h=800&fit=crop",
+      "price": 2199,
+      "salePrice": 1979,
+      "discount": 10,
+      "category": "Shirts"
+    },
+    {
+      "id": 4,
+      "name": "Men Printed Cotton Shirt",
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=800&fit=crop",
+      "price": 2399,
+      "salePrice": 1919,
+      "discount": 20,
+      "category": "Shirts"
+    },
+    {
+      "id": 5,
+      "name": "Men Striped Formal Shirt",
+      "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&h=800&fit=crop",
+      "price": 2499,
+      "salePrice": 1999,
+      "discount": 20,
+      "category": "Shirts"
+    },
+    {
+      "id": 6,
+      "name": "Men Solid Casual Shirt",
+      "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&h=800&fit=crop",
+      "price": 1899,
+      "salePrice": 1709,
+      "discount": 10,
+      "category": "Shirts"
+    }
+  ],
+  "bottomWear": [
+    {
+      "id": 1,
+      "name": "Men Urban Fit Cotton Stretch Trouser - Black",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01170-Black_02.jpg?v=1707629829&width=600",
+      "price": 2599,
+      "salePrice": 2437,
+      "discount": 6,
+      "category": "Trousers"
+    },
+    {
+      "id": 2,
+      "name": "Men Brooklyn Fit Cotton Stretch Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01138-Black_02.jpg?v=1718950562&width=600",
+      "price": 2099,
+      "salePrice": 1349,
+      "discount": 50,
+      "category": "Trousers"
+    },
+    {
+      "id": 3,
+      "name": "Men Casual Cotton Trouser - Brown",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR00715_BROWN_02.jpg?v=1707627534&width=1000",
+      "price": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "category": "Trousers"
+    },
+    {
+      "id": 4,
+      "name": "Men Solid Cotton Shorts - Dark Grey",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSO00249_Darkgrey_02.jpg?v=1707624263&width=1000",
+      "price": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "category": "Shorts"
+    },
+    {
+      "id": 5,
+      "name": "Men Slim Fit Denim Jeans",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=800&fit=crop",
+      "price": 2999,
+      "salePrice": 2399,
+      "discount": 20,
+      "category": "Jeans"
+    },
+    {
+      "id": 6,
+      "name": "Men Joggers",
+      "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop",
+      "price": 1799,
+      "salePrice": 1439,
+      "discount": 20,
+      "category": "Joggers"
+    }
+  ],
+  "festiveEdit": [
+    {
+      "id": 1,
+      "name": "Men Festive Collection Shirt - Burgundy",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05398LS-Burgundy_01.jpg?v=1741240019&width=600",
+      "price": 2999,
+      "salePrice": 2399,
+      "discount": 20,
+      "category": "Festive"
+    },
+    {
+      "id": 2,
+      "name": "Men Festive Printed Shirt",
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=800&fit=crop",
+      "price": 3299,
+      "salePrice": 2639,
+      "discount": 20,
+      "category": "Festive"
+    },
+    {
+      "id": 3,
+      "name": "Men Festive Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR00715_BROWN_02.jpg?v=1707627534&width=1000",
+      "price": 2799,
+      "salePrice": 2239,
+      "discount": 20,
+      "category": "Festive"
+    },
+    {
+      "id": 4,
+      "name": "Men Festive Kurta Shirt",
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&h=800&fit=crop",
+      "price": 3499,
+      "salePrice": 2799,
+      "discount": 20,
+      "category": "Festive"
+    }
+  ],
+  "plusSize": [
+    {
+      "id": 1,
+      "name": "Men Plus Size Cotton Shirt - Aqua",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05399LS-Aqua_02.jpg?v=1707619240&width=600",
+      "price": 2299,
+      "salePrice": 2155,
+      "discount": 6,
+      "category": "Plus Size"
+    },
+    {
+      "id": 2,
+      "name": "Men Plus Size Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01170-Black_02.jpg?v=1707629829&width=600",
+      "price": 2599,
+      "salePrice": 2437,
+      "discount": 6,
+      "category": "Plus Size"
+    },
+    {
+      "id": 3,
+      "name": "Men Plus Size Casual Shirt",
+      "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&h=800&fit=crop",
+      "price": 2199,
+      "salePrice": 1979,
+      "discount": 10,
+      "category": "Plus Size"
+    },
+    {
+      "id": 4,
+      "name": "Men Plus Size Jeans",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=800&fit=crop",
+      "price": 2999,
+      "salePrice": 2399,
+      "discount": 20,
+      "category": "Plus Size"
+    }
+  ],
+  "festiveSale": [
+    {
+      "id": 1,
+      "name": "Men Sale - Cotton Shorts",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSO00249_Darkgrey_02.jpg?v=1707624263&width=1000",
+      "price": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "category": "Sale"
+    },
+    {
+      "id": 2,
+      "name": "Men Sale - Brooklyn Fit Trouser",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMTR01138-Black_02.jpg?v=1718950562&width=600",
+      "price": 2099,
+      "salePrice": 1349,
+      "discount": 50,
+      "category": "Sale"
+    },
+    {
+      "id": 3,
+      "name": "Men Sale - Casual Shirt",
+      "image": "https://www.indianterrain.com/cdn/shop/files/ITMSH05398LS-Burgundy_01.jpg?v=1741240019&width=600",
+      "price": 1999,
+      "salePrice": 937,
+      "discount": 53,
+      "category": "Sale"
+    },
+    {
+      "id": 4,
+      "name": "Men Sale - Slim Fit Jeans",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=800&fit=crop",
+      "price": 2999,
+      "salePrice": 1499,
+      "discount": 50,
+      "category": "Sale"
+    },
+    {
+      "id": 5,
+      "name": "Men Sale - Printed Shirt",
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=800&fit=crop",
+      "price": 2399,
+      "salePrice": 1199,
+      "discount": 50,
+      "category": "Sale"
+    },
+    {
+      "id": 6,
+      "name": "Men Sale - Joggers",
+      "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop",
+      "price": 1799,
+      "salePrice": 899,
+      "discount": 50,
+      "category": "Sale"
+    }
+  ],
+  "lookbook": [
+    {
+      "id": 1,
+      "category": "Shirts",
+      "items": [
+        {
+          "id": 1,
+          "name": "Checked Shirts",
+          "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop",
+          "link": "/collections/checked-shirts"
+        },
+        {
+          "id": 2,
+          "name": "Printed Shirts",
+          "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop",
+          "link": "/collections/printed-shirts"
+        },
+        {
+          "id": 3,
+          "name": "Solid Shirts",
+          "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=400&h=500&fit=crop",
+          "link": "/collections/solid-shirts"
+        },
+        {
+          "id": 4,
+          "name": "Striped Shirts",
+          "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=400&h=500&fit=crop",
+          "link": "/collections/striped-shirts"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Bottom Wear",
+      "items": [
+        {
+          "id": 5,
+          "name": "Trousers",
+          "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop",
+          "link": "/collections/trousers"
+        },
+        {
+          "id": 6,
+          "name": "Jeans",
+          "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop",
+          "link": "/collections/jeans"
+        },
+        {
+          "id": 7,
+          "name": "Joggers",
+          "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=500&fit=crop",
+          "link": "/collections/joggers"
+        },
+        {
+          "id": 8,
+          "name": "Shorts",
+          "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=500&fit=crop",
+          "link": "/collections/shorts"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "T-shirts",
+      "items": [
+        {
+          "id": 9,
+          "name": "Crew Necks",
+          "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+          "link": "/collections/crew-necks"
+        },
+        {
+          "id": 10,
+          "name": "Henleys",
+          "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop",
+          "link": "/collections/henleys"
+        },
+        {
+          "id": 11,
+          "name": "Polos",
+          "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=500&fit=crop",
+          "link": "/collections/polos"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Layers",
+      "items": [
+        {
+          "id": 12,
+          "name": "Jackets",
+          "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
+          "link": "/collections/jackets"
+        },
+        {
+          "id": 13,
+          "name": "Sweaters",
+          "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop",
+          "link": "/collections/sweaters"
+        },
+        {
+          "id": 14,
+          "name": "Sweatshirts",
+          "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=500&fit=crop",
+          "link": "/collections/sweatshirts"
+        }
+      ]
+    }
+  ]
+}
